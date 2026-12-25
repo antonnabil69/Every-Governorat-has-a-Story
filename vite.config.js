@@ -19,6 +19,6 @@ function spaFallback404() {
 
 export default defineConfig({
 
-  base: '/governorates-3d/',
+  base: '/',
   plugins: [react(), tailwindcss(), spaFallback404()],
 })
